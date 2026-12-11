@@ -9,12 +9,14 @@
     var open = mobileMenu.classList.toggle('open');
     menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
     menuBtn.textContent = open ? '✕' : '☰';
+    menuBtn.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
   });
   mobileMenu && mobileMenu.addEventListener('click', function(e){
     if(e.target.tagName === 'A'){
       mobileMenu.classList.remove('open');
       menuBtn.setAttribute('aria-expanded','false');
       menuBtn.textContent = '☰';
+      menuBtn.setAttribute('aria-label','Open menu');
     }
   });
 
