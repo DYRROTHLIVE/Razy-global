@@ -20,6 +20,14 @@
     }
   });
 
+
+  /* Theme toggle */
+  var themeBtn=document.getElementById('themeBtn');
+  function curTheme(){return document.documentElement.getAttribute('data-theme')||(window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');}
+  function paintTheme(){if(themeBtn){var d=curTheme()==='dark';themeBtn.textContent=d?'☀️':'🌙';themeBtn.setAttribute('aria-label',d?'Switch to light theme':'Switch to dark theme');}}
+  themeBtn&&themeBtn.addEventListener('click',function(){var next=curTheme()==='dark'?'light':'dark';document.documentElement.setAttribute('data-theme',next);try{localStorage.setItem('razy-theme',next);}catch(e){}paintTheme();});
+  paintTheme();
+
   /* Work filter */
   var filterBtns = Array.prototype.slice.call(document.querySelectorAll('.filter-btn'));
   var items = Array.prototype.slice.call(document.querySelectorAll('.work-item'));
