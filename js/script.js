@@ -24,7 +24,7 @@
   /* Theme toggle */
   var themeBtn=document.getElementById('themeBtn');
   function curTheme(){return document.documentElement.getAttribute('data-theme')||(window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');}
-  function paintTheme(){if(themeBtn){var d=curTheme()==='dark';themeBtn.textContent=d?'☀️':'🌙';themeBtn.setAttribute('aria-label',d?'Switch to light theme':'Switch to dark theme');}}
+  function paintTheme(){if(themeBtn){var d=curTheme()==='dark';themeBtn.textContent=d?'LIGHT':'DARK';themeBtn.setAttribute('aria-label',d?'Switch to light theme':'Switch to dark theme');}}
   themeBtn&&themeBtn.addEventListener('click',function(){var next=curTheme()==='dark'?'light':'dark';document.documentElement.setAttribute('data-theme',next);try{localStorage.setItem('razy-theme',next);}catch(e){}paintTheme();});
   paintTheme();
 

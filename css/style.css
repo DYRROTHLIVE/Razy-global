@@ -513,3 +513,11 @@ footer.site{border-top:2px solid var(--ink)}
 input,textarea,select{border-radius:2px!important}
 .filter-btn,.pick{border-radius:2px!important;text-transform:uppercase;letter-spacing:.06em;font-size:12px}
 ::selection{background:var(--lime);color:#111}
+
+/* header + toggle refinement */
+.theme-btn{width:auto;padding:0 12px;border-radius:2px;font-family:var(--font-mono);font-size:11px;letter-spacing:.12em;background:transparent}
+.menu-btn{border-radius:2px;background:transparent}
+header.site .btn{white-space:nowrap;padding:10px 16px;font-size:12px}
+.hero-status{border:0;background:transparent;padding:0;font-family:var(--font-mono);font-size:12px}
+.hl{background:none;color:inherit;font-style:italic;text-decoration:underline;text-decoration-color:var(--lime);text-decoration-thickness:6px;text-underline-offset:2px}
+@media(max-width:560px){header.site .btn{display:none}}
