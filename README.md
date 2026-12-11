@@ -23,10 +23,6 @@ razy-global-offer/
 └── README.md
 ```
 
-## Kaise kholein
-`index.html` browser mein kholo, upar ke menu se har page khulega.
-Poora folder kisi bhi static host (Netlify, Vercel, GitHub Pages) par upload karke live kar sakte ho — saari files saath rakhna, structure change mat karna.
-
 ## Content
 - Services, 17 real projects, process, skills, brief builder, FAQ, Legal & Help
 - Starting price: ₹6,999 (Indian Rupees)
