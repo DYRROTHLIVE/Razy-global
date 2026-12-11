@@ -523,3 +523,8 @@ header.site .btn{white-space:nowrap;padding:10px 16px;font-size:12px}
 @media(max-width:560px){header.site .btn{display:none}}
 
 .skip-link{position:absolute;left:-9999px;top:0;background:var(--ink);color:var(--bg);padding:12px 18px;z-index:100}.skip-link:focus{left:12px;top:12px}
+/* CLS fix: font fallback metrics */
+@font-face{font-family:"Fraunces Fallback";src:local("Georgia");size-adjust:105%;ascent-override:90%;descent-override:22%}
+@font-face{font-family:"Archivo Fallback";src:local("Arial");size-adjust:102%;ascent-override:92%;descent-override:24%}
+:root{--font-display:"Fraunces","Fraunces Fallback",Georgia,serif;--font-body:"Archivo","Archivo Fallback",system-ui,sans-serif}
+.hero-img{aspect-ratio:3/2;height:auto}
