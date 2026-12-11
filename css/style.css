@@ -521,3 +521,5 @@ header.site .btn{white-space:nowrap;padding:10px 16px;font-size:12px}
 .hero-status{border:0;background:transparent;padding:0;font-family:var(--font-mono);font-size:12px}
 .hl{background:none;color:inherit;font-style:italic;text-decoration:underline;text-decoration-color:var(--lime);text-decoration-thickness:6px;text-underline-offset:2px}
 @media(max-width:560px){header.site .btn{display:none}}
+
+.skip-link{position:absolute;left:-9999px;top:0;background:var(--ink);color:var(--bg);padding:12px 18px;z-index:100}.skip-link:focus{left:12px;top:12px}
