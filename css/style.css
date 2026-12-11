@@ -486,3 +486,30 @@
   .mobile-menu a.active{color:var(--lime-deep)}
   .page-hero{padding:44px 0 6px}
   @media (min-width:860px){.page-hero{padding:64px 0 6px}}
+
+/* ===== EDITORIAL REDESIGN ===== */
+:root{--font-display:"Fraunces",Georgia,serif;--font-body:"Archivo",system-ui,sans-serif;--radius:4px;--lime:#D8FF3E}
+body{letter-spacing:-.01em}
+h1,h2{font-family:var(--font-display);font-weight:600;letter-spacing:-.03em;line-height:1.02}
+h1 em,h2 em,.hl{font-style:italic;font-weight:400}
+.shards,.shard{display:none!important}
+.hero{padding-top:72px}
+.hero h1{font-size:clamp(44px,8vw,96px)}
+.sec-head h2{font-size:clamp(34px,5vw,58px)}
+section.block{padding:88px 0;border-top:1px solid var(--line)}
+.btn{border-radius:2px;text-transform:uppercase;letter-spacing:.08em;font-size:13px;padding:16px 26px}
+.btn-lime{background:var(--ink);color:var(--bg)}
+.btn-lime:hover{background:var(--lime);color:#111}
+.card,.work-item,.svc,.step,.faq-item,.legal-card,.price-card,.hero-float-card{border-radius:4px!important;box-shadow:none!important;border:1px solid var(--line)}
+.work-item{background:transparent}
+.work-item:hover{border-color:var(--ink);transform:translateY(-3px)}
+.tag,.hero-status{border-radius:2px;text-transform:uppercase;letter-spacing:.12em}
+.nav-links a{border-radius:2px;text-transform:uppercase;font-size:12px;letter-spacing:.1em}
+.brand .word{font-family:var(--font-display);font-size:30px}
+.hero-img,.split img{border-radius:4px!important;filter:grayscale(15%) contrast(1.05)}
+.ticker{border-top:1px solid var(--ink);border-bottom:1px solid var(--ink);background:transparent;color:var(--ink)}
+footer.site{border-top:2px solid var(--ink)}
+.foot-brand{font-family:var(--font-display);font-size:44px}
+input,textarea,select{border-radius:2px!important}
+.filter-btn,.pick{border-radius:2px!important;text-transform:uppercase;letter-spacing:.06em;font-size:12px}
+::selection{background:var(--lime);color:#111}
